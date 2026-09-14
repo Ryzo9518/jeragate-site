@@ -21,8 +21,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Stage public site files only
+        run: |
+          mkdir _public
+          cp -r index.html assets robots.txt sitemap.xml .nojekyll _public/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _public
       - id: deployment
         uses: actions/deploy-pages@v4
