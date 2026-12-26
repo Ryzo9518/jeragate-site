@@ -63,15 +63,15 @@ FAQ = [
  ("What was in your own move, and what was not?", "The full general ledger of Jera Consulting, FY2023 to FY2027 (to June 2026): 20,710 lines in 6,867 journals. Every account agreed with the source trial balance. That includes one documented balancing journal, which we will show you. Invoice-level customer and supplier history was not part of that load."),
  ("Will you change anything in our current system?", "No. We read from it or work from its exports. We do not post anything back to it."),
  ("What is not in the price?", "Sage Intacct licences, past years of transactions, stock and fixed assets, custom reports, and links to your other systems. We tell you which of these apply before you accept."),
- ("When do we pay?", "Half when you accept, half when you sign off the figures. You have five business days to check them and tell us what is wrong. If we hear nothing, or you start working in the new system, that counts as sign-off."),
- ("Who does the work?", "JeraGate gives you the quote, signs the contract and stays responsible. Consultants from the Jera group do the work with us. Software does the repetitive parts, and a person checks the mapping and the totals."),
+ ("When do we pay?", "Half when you accept, half when you sign off the figures. How long you have to check them, and what counts as sign-off, is set out in the written quote before you accept."),
+ ("Who does the work?", "JeraGate gives you the quote, signs the contract and stays responsible. Consultants from the Jera group do the work with us. Our own migration software reads, maps and loads the data, and a person checks the mapping and the totals."),
 ]
 index = f'''
 <section class="hero-dark on-dark"><div class="container hero2">
 <div>
 <p class="overline">Pastel and Sage Accounting to Sage Intacct</p>
-<h1>We moved our own books first. The difference was <span class="zero">R0.00.</span></h1>
-<p class="lead">Our group moved 20,710 ledger lines from Sage Accounting. After one documented balancing journal, every account agreed with the old trial balance. Now we move other South African companies, from R45,000.</p>
+<h1>We moved our own books first. After one balancing journal, the difference was <span class="zero">R0.00.</span></h1>
+<p class="lead">20,710 ledger lines, from Sage Accounting to Sage Intacct, checked account by account against the old trial balance. Now we move other South African companies, from R45,000.</p>
 <div class="hero-actions"><a class="btn btn--on-dark" href="#price">See your price in 30 seconds</a><a href="#proof">Look at the evidence</a></div>
 </div>
 <div class="slip" role="img" aria-label="Summary of Jera's own move: 20,710 ledger lines, 6,867 journals, five financial years, difference R0.00">
@@ -91,7 +91,7 @@ index = f'''
 {pick("hist", "What must be in Sage Intacct on day one?", [("open", "Balances and open items"), ("full", "Past years as well")])}
 {pick("train", "Do you want us to train your team?", [("no", "No"), ("yes", "Yes")])}
 </form>
-<div class="answer" id="answer" aria-live="polite"><p class="overline">Your price</p><p class="big" data-price>R45,000</p><p class="opt-name" data-name>One-Click Migrate</p><p data-why>One company, one bank account and rand only. This is our standard move.</p><a class="btn btn--primary" href="#contact" data-cta>Ask for this quote</a><p class="note">We check your data first, then confirm the price in writing. Once you accept, it is fixed. For Pastel, that check includes a practice run on a copy of your data. No VAT is added, because JeraGate is not registered for VAT.</p></div></div>
+<div class="answer" id="answer" aria-live="polite"><p class="overline">Your price</p><p class="big" data-price>R45,000</p><p class="opt-name" data-name>One-Click Migrate</p><p data-why>One company, one bank account and rand only. This is our standard move.</p><a class="btn btn--primary" href="#contact" data-cta>Ask for this quote</a><p class="note">We check your data first, then confirm the price in writing. Once you accept, it is fixed. We have not yet taken a Pastel company live with this method, so a Pastel price is confirmed only after a practice run on a copy of your data. No VAT is added at present: JeraGate is not registered for VAT.</p></div></div>
 </div></section>
 
 <section class="section tint"><div class="container">
