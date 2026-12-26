@@ -1,0 +1,77 @@
+<div class="sent card card--raised" id="sent" role="status" tabindex="-1">
+            <h3>Sent. A person will reply from ryan@jera.co.za.</h3>
+            <p class="prose">We have the message from <span data-field="name">you</span> and will reply to <span data-field="email">the email address you gave us</span>.</p>
+          </div>
+
+          <form class="form" action="https://api.web3forms.com/submit" method="post" aria-labelledby="contact-h" data-form data-sent="sent" data-subject="JeraGate enquiry">
+            <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY_PENDING">
+            <input type="hidden" name="subject" value="JeraGate enquiry from the website">
+            <input type="hidden" name="from_name" value="JeraGate website">
+            <input type="hidden" name="redirect" value="https://jeragate.co.za/#sent">
+            <input type="hidden" name="page" value="home">
+            <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="error-summary" role="alert" tabindex="-1" hidden data-summary>
+              <p><strong>Check the form before sending.</strong></p>
+              <ul></ul>
+            </div>
+
+            <div class="error-summary" role="alert" tabindex="-1" hidden data-fail>
+              <p>The message did not send. Email us directly: <a href="mailto:ryan@jera.co.za" data-mailto>ryan@jera.co.za</a></p>
+            </div>
+
+            <div class="field">
+              <label class="label" for="f-name">Your name</label>
+              <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="120" required data-err="e-name">
+              <p class="error" id="e-name" hidden>Enter your name.</p>
+            </div>
+
+            <div class="field">
+              <label class="label" for="f-email">Work email</label>
+              <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="h-email" data-desc="h-email" data-err="e-email">
+              <p class="hint" id="h-email">We reply to this address.</p>
+              <p class="error" id="e-email" hidden>Enter a work email address so we can reply.</p>
+            </div>
+
+            <div class="field">
+              <label class="label" for="f-company">Company</label>
+              <input class="input" id="f-company" name="company" type="text" autocomplete="organization" maxlength="120" required data-err="e-company">
+              <p class="error" id="e-company" hidden>Enter your company name.</p>
+            </div>
+
+            
+
+            <div class="field">
+              <label class="label" for="f-message">What would you like to discuss?</label>
+              <input class="input" id="f-message" name="message" type="text" maxlength="500" placeholder="For example: one company on Pastel, two bank accounts" required data-err="e-message">
+              <p class="error" id="e-message" hidden>Tell us in one line what you would like to discuss.</p>
+            </div>
+
+            <div>
+              <button class="btn btn--primary" type="submit" aria-describedby="popia-short" data-submit>Send</button>
+              <p class="btn-note">A person replies by email from ryan@jera.co.za.</p>
+            </div>
+
+            <p class="visually-hidden" aria-live="polite" data-live></p>
+
+            <div>
+              <p class="popia" id="popia-short"><strong>How we use what you send.</strong> We collect your name, work email, company, and your message so that a person at JeraGate (Pty) Ltd can reply to you. Giving them is voluntary; without an email address we cannot answer. We do not add you to a list. Your message is delivered to our mailbox by Web3Forms, a form service outside South Africa. Responsible party: JeraGate (Pty) Ltd, PostNet Suite 303, Private Bag X1, Melkbosstrand, 7437; <a href="mailto:ryan@jera.co.za">ryan@jera.co.za</a>. You may ask what we hold about you, ask us to correct or delete it, or complain to the Information Regulator (South Africa), <a href="https://inforegulator.org.za">inforegulator.org.za</a>.</p>
+
+              <details class="popia-full" id="popia" tabindex="-1">
+                <summary>Read the full notice</summary>
+                <p><strong>Full notice under section 18 of the Protection of Personal Information Act, 2013</strong></p>
+                <ol>
+                  <li><strong>Who is collecting your information.</strong> JeraGate (Pty) Ltd, registration number 2026/732308/07, postal address PostNet Suite 303, Private Bag X1, Melkbosstrand, 7437, is the responsible party. Information Officer: the directors, reachable at <a href="mailto:ryan@jera.co.za">ryan@jera.co.za</a>.</li>
+                  <li><strong>What we collect.</strong> Your name, work email address, company name, the message you type. We collect it from you directly, through the form or by email.</li>
+                  <li><strong>Why.</strong> To reply to your enquiry or referral and, if you ask for one, to arrange a walkthrough or a scoping conversation. We do not use it for marketing and do not add you to any list.</li>
+                  <li><strong>Voluntary.</strong> Giving this information is voluntary. If you leave out your email address we will have no way to reply.</li>
+                  <li><strong>Who receives it.</strong> The directors and staff of JeraGate (Pty) Ltd who handle enquiries and, where your enquiry concerns a migration, the consultants of Jera Consulting (Pty) Ltd who would run it. The form is delivered through Web3Forms, a service operated by Web3Creative, a business registered in Kerala, India, whose servers are in the United States; Web3Forms states that it does not store submissions but processes and forwards them. The message is then held in a Microsoft 365 mailbox. That is a transfer outside the Republic under section 72 of the Act; we rely on the service's published privacy commitments and on the fact that you have chosen to send us the information.</li>
+                  <li><strong>This website's host.</strong> This site is served by GitHub Pages (GitHub, Inc., United States). GitHub states that "when a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not" (docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages). JeraGate does not receive those logs. This site sets no cookies and runs no analytics.</li>
+                  <li><strong>Security.</strong> Enquiries are held in the mailbox of the responsible party and are not stored on this website.</li>
+                  <li><strong>How long.</strong> We keep enquiry messages for as long as needed to answer and follow up, and delete them within 12 months of the last contact.</li>
+                  <li><strong>Your rights.</strong> You may ask what personal information we hold about you, ask us to correct or delete it, and object to its processing, by writing to <a href="mailto:ryan@jera.co.za">ryan@jera.co.za</a>. You may complain to the Information Regulator (South Africa): <a href="https://inforegulator.org.za">https://inforegulator.org.za</a>.</li>
+                  <li><strong>No law requires you to give us this information.</strong> It is collected only because you chose to contact us.</li>
+                </ol>
+              </details>
+            </div>
+          </form>
