@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#060606"/>
-  <circle cx="32" cy="32" r="22" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1.5"/>
-  <circle cx="46" cy="17" r="4" fill="#ff3fa4"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="26" font-weight="800" fill="#ffffff">J</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-labelledby="fav-title"><title id="fav-title">Jeragate</title>
+  <rect width="100" height="100" rx="22" fill="#241230"/>
+  <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="21,25 46,50 21,75" stroke="#ee255e"/>
+    <polyline points="51,25 76,50 51,75" stroke="#ffffff"/>
+  </g>
 </svg>
