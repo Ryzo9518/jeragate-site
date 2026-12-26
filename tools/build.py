@@ -29,7 +29,7 @@ def shell(title, desc, path, body):
 <link rel="apple-touch-icon" href="{up}assets/favicon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="JeraGate"><meta property="og:locale" content="en_ZA">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{SITE}{path}">
-<meta property="og:image" content="{SITE}assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="We moved our own books first. R0.00 difference.">
+<meta property="og:image" content="{SITE}assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="We moved our own books first.">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -59,19 +59,19 @@ def pick(name, legend, opts):
 
 FAQ = [
  ("Do you bring all our history across?", "Not in the fixed prices. They cover your opening balances, customers, suppliers and every item still open on the cutover date. Your old system stays as it is, so you can look things up. If you need past years in Sage Intacct, we scope that with you and quote it separately."),
- ("Was your own move from Pastel?", "No. We moved from Sage Accounting. Pastel stores its data differently, so every Pastel move starts with a practice run on your own data before anything goes into your live company."),
+ ("Was your own move from Pastel?", "No. We moved from Sage Accounting. Pastel stores its data differently, and we have not yet taken a Pastel company live with this method. So a Pastel move starts with a practice run on a copy of your data. If the totals do not agree, nothing goes into your live company."),
  ("What was in your own move, and what was not?", "The full general ledger of Jera Consulting, FY2023 to FY2027 (to June 2026): 20,710 lines in 6,867 journals. Every account agreed with the source trial balance. That includes one documented balancing journal, which we will show you. Invoice-level customer and supplier history was not part of that load."),
  ("Will you change anything in our current system?", "No. We read from it or work from its exports. We do not post anything back to it."),
  ("What is not in the price?", "Sage Intacct licences, past years of transactions, stock and fixed assets, custom reports, and links to your other systems. We tell you which of these apply before you accept."),
- ("When do we pay?", "Half when you accept, half when you sign off the figures. The full terms are in the written quote."),
- ("Who does the work?", "Consultants from the Jera group. Software does the repetitive parts, and a person checks the mapping and the totals."),
+ ("When do we pay?", "Half when you accept, half when you sign off the figures. You have five business days to check them and tell us what is wrong. If we hear nothing, or you start working in the new system, that counts as sign-off."),
+ ("Who does the work?", "JeraGate gives you the quote, signs the contract and stays responsible. Consultants from the Jera group do the work with us. Software does the repetitive parts, and a person checks the mapping and the totals."),
 ]
 index = f'''
 <section class="hero-dark on-dark"><div class="container hero2">
 <div>
 <p class="overline">Pastel and Sage Accounting to Sage Intacct</p>
 <h1>We moved our own books first. The difference was <span class="zero">R0.00.</span></h1>
-<p class="lead">20,710 ledger lines. Five financial years. Every account agreed with the old trial balance. Now we move other South African companies to Sage Intacct, at a fixed price from R45,000.</p>
+<p class="lead">Our group moved 20,710 ledger lines from Sage Accounting. After one documented balancing journal, every account agreed with the old trial balance. Now we move other South African companies, from R45,000.</p>
 <div class="hero-actions"><a class="btn btn--on-dark" href="#price">See your price in 30 seconds</a><a href="#proof">Look at the evidence</a></div>
 </div>
 <div class="slip" role="img" aria-label="Summary of Jera's own move: 20,710 ledger lines, 6,867 journals, five financial years, difference R0.00">
@@ -82,7 +82,7 @@ index = f'''
 </div></section>
 
 <section class="section" id="price"><div class="container">
-<div class="section-head"><h2>What would your move cost?</h2><p class="section-intro">Most people have to sit through a sales call to find out. Answer six questions instead. We do not ask for your details.</p></div>
+<div class="section-head"><h2>What would your move cost?</h2><p class="section-intro">Most people have to sit through a sales call to find out. Answer six questions instead. The price covers the move only: Sage Intacct licences and past years of transactions are extra.</p></div>
 <div class="quote"><form id="quote" class="quote-form">
 {pick("sys", "What do you run today?", [("pastel", "Sage Pastel"), ("sa", "Sage Accounting"), ("other", "Something else")])}
 {pick("co", "How many companies?", [("1", "1"), ("2", "2"), ("3", "3 or more")])}
@@ -91,23 +91,23 @@ index = f'''
 {pick("hist", "What must be in Sage Intacct on day one?", [("open", "Balances and open items"), ("full", "Past years as well")])}
 {pick("train", "Do you want us to train your team?", [("no", "No"), ("yes", "Yes")])}
 </form>
-<div class="answer" id="answer" aria-live="polite"><p class="overline">Your fixed price</p><p class="big" data-price>R45,000</p><p class="opt-name" data-name>One-Click Migrate</p><p data-why>One company, one bank account and rand only. This is our standard move.</p><a class="btn btn--primary" href="#contact" data-cta>Ask for this quote</a><p class="note">This is a guide. We confirm it in writing after a short check of your data. JeraGate is not registered for VAT, so no VAT is added. Sage Intacct licences are quoted separately.</p></div></div>
+<div class="answer" id="answer" aria-live="polite"><p class="overline">Your price</p><p class="big" data-price>R45,000</p><p class="opt-name" data-name>One-Click Migrate</p><p data-why>One company, one bank account and rand only. This is our standard move.</p><a class="btn btn--primary" href="#contact" data-cta>Ask for this quote</a><p class="note">We check your data first, then confirm the price in writing. Once you accept, it is fixed. For Pastel, that check includes a practice run on a copy of your data. No VAT is added, because JeraGate is not registered for VAT.</p></div></div>
 </div></section>
 
 <section class="section tint"><div class="container">
-<div class="section-head"><h2>Three prices. All of them on this page.</h2></div>
+<div class="section-head"><h2>Three prices. All of them on this page.</h2><p class="section-intro">Each is confirmed in a written quote that is valid for 30 days.</p></div>
 <div class="prices">
 <div class="card card--raised"><h3>One-Click Migrate</h3><p class="amt">R45,000</p><p>For one straightforward company with clean data.</p><ul class="ticks"><li>Opening balances</li><li>Customers and suppliers</li><li>Every open item</li><li>One bank account</li><li>Comparison with your trial balance</li></ul></div>
 <div class="card card--raised"><h3>Light Scope</h3><p class="amt">R95,000</p><p>For businesses with more moving parts.</p><ul class="ticks"><li>All of One-Click Migrate</li><li>A scoping workshop first</li><li>Up to 2 companies and 5 locations</li><li>Up to 3 banks and 2 currencies</li></ul></div>
 <div class="card card--raised"><h3>Light Scope + Training</h3><p class="amt">R125,000</p><p>For teams new to Sage Intacct.</p><ul class="ticks"><li>All of Light Scope</li><li>4 half-day remote sessions</li><li>For up to 8 people</li></ul></div>
-</div><p class="note">Bigger than this, or on another system? We scope it and give you a fixed price in writing.</p></div></section>
+</div><p class="note">Bigger than this, or on another system? We scope it and quote in writing. JeraGate serves companies in South Africa.</p></div></section>
 
 <section class="section" id="proof"><div class="container proof2">
 <div><h2>Why we did it to ourselves first</h2>
 <p class="prose">Anyone can say a migration will balance. We wanted to know what it takes, so we put our own ledger through it.</p>
 <p class="prose">The first attempts were not good enough. The ready-made import files left out opening balances and part of the bank history. So we went back to the full transaction report, rebuilt every journal on its real date and compared every account again.</p>
 <p class="prose">That is why we compare before you sign off, not after.</p></div>
-<div class="card card--boundary"><h3>What we will not hide</h3><ul><li>It is one migration, and it was our own.</li><li>It moved from Sage Accounting, not Pastel.</li><li>The match includes one balancing journal, which we can show you.</li><li>Invoice-level history was not part of it.</li></ul><p><a href="#contact">Ask to see the evidence on a call</a></p></div>
+<div class="card card--boundary"><h3>What we will not hide</h3><ul><li>It is one migration, and it was our own.</li><li>It moved from Sage Accounting. We have not yet used this method to take a Pastel company live.</li><li>The match includes one balancing journal, which we can show you.</li><li>Invoice-level history was not part of it.</li></ul><p><a href="#contact">Ask to see the evidence on a call</a></p></div>
 </div></section>
 
 <section class="section tint" id="how"><div class="container">
@@ -132,8 +132,8 @@ CHECK = eval((ROOT / "tools/checklist.txt").read_text())
 N = sum(len(i) for _, i in CHECK)
 check = f'''<section class="hero-dark on-dark"><div class="container"><h1 class="h1--page">{N} things to sort out before you leave Pastel</h1><p class="lead">Hand this to your bookkeeper. If most of it is done, your move will be far easier, whoever does it.</p><p class="hero-actions"><button class="btn btn--on-dark" type="button" id="print">Print or save as PDF</button><span id="done" aria-live="polite">0 of {N} done</span></p></div></section>
 <section class="section"><div class="container lists">''' + "".join(f'<div class="card"><h2>{i}. {t}</h2>' + "".join(f'<label class="tick"><input type="checkbox"><span>{x}</span></label>' for x in items) + "</div>" for i, (t, items) in enumerate(CHECK, 1)) + '''</div></section>
-<section class="section tint noprint"><div class="container check-cta"><div><h2>Want to know what it would cost?</h2><p class="prose">Answer six questions and see a fixed price. We do not ask for your details.</p></div><a class="btn btn--primary" href="../#price">See your price</a></div></section>'''
-(ROOT / "index.html").write_text(shell("Pastel to Sage Intacct from R45,000, fixed | JeraGate", "We moved our own books to Sage Intacct first: 20,710 ledger lines, R0.00 difference. See the fixed price for your move in 30 seconds.", "", index))
+<section class="section tint noprint"><div class="container check-cta"><div><h2>Want to know what it would cost?</h2><p class="prose">Answer six questions and see a price. We do not ask for your details.</p></div><a class="btn btn--primary" href="../#price">See your price</a></div></section>'''
+(ROOT / "index.html").write_text(shell("Pastel to Sage Intacct from R45,000 | JeraGate", "We moved our own books to Sage Intacct first and matched every account. See the price for your move in 30 seconds.", "", index))
 (ROOT / "checklist/index.html").write_text(shell(f"{N}-point checklist for leaving Pastel | JeraGate", "What to sort out before you move from Pastel to Sage Intacct. Free, printable, no sign-up.", "checklist/", check))
 (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{date.today()}</lastmod></url>" for p in ("", "checklist/")) + "</urlset>\n")
 print("built", N, "checklist items")

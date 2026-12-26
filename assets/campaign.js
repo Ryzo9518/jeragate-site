@@ -7,7 +7,7 @@ if (q) {
     let r;
     if (d.sys === 'other' || big || d.hist === 'full') {
       const why = d.sys === 'other' ? 'We need to look at your system first.' : d.hist === 'full' ? 'Past years take more work, and how much depends on your data.' : 'Your setup is bigger than our standard prices cover.';
-      r = ['We scope it', 'Fixed price after a short call', why + ' You still get one fixed price in writing before you decide.', 'Ask us to scope it'];
+      r = ['We scope it', 'Priced after a short call', why + ' You get the price in writing before you decide.', 'Ask us to scope it'];
     } else if (d.train === 'yes') r = ['R125,000', 'Light Scope + Training', 'A scoping workshop, the move, and four half-day sessions for up to eight people.', 'Ask for this quote'];
     else if (d.co === '1' && d.bank === '1' && d.cur === '1') r = ['R45,000', 'One-Click Migrate', 'One company, one bank account and rand only. This is our standard move.', 'Ask for this quote'];
     else r = ['R95,000', 'Light Scope', 'You have more than one company, bank account or currency, so we start with a scoping workshop.', 'Ask for this quote'];
