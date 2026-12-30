@@ -1,0 +1,96 @@
+@charset "utf-8";
+/* Jera family design tokens.
+   Token NAMES are shared by JeraGate, Jera Consulting and later JeraXis.
+   VALUES on this file are JeraGate's purple, futuristic look.
+   Other sites reuse the same names with their own values.
+   Keep every name in this file stable. */
+
+:root {
+  color-scheme: dark;
+
+  /* --- Jera Consulting source colours (verbatim) --- */
+  --ink: #0B1437;
+  --body: #39415F;
+  --purple: #6D28D9;
+  --paper: #F6F5F1;
+  --line: #DAD8E6;
+  --lav: #A78BFA;
+
+  /* --- Family surfaces --- */
+  --void: #070C24;
+  --navy: #0B1437;
+  --navy-mid: #141C4A;
+  --card: rgba(20, 28, 74, 0.78);
+  --card-solid: #141C4A;
+  --overlay: rgba(7, 12, 36, 0.72);
+
+  /* --- Family text --- */
+  --text: #D8D6EA;
+  --text-bright: #FFFFFF;
+  --text-muted: #B4B1D2;
+  --text-soft: #C9C6E6;
+  --on-lav: #0B1437;
+
+  /* --- Family borders and focus --- */
+  --hairline: rgba(255, 255, 255, 0.16);
+  --hairline-strong: rgba(167, 139, 250, 0.45);
+  --focus: #A78BFA;
+
+  /* --- Status --- */
+  --danger: #FDA4AF;
+  --danger-bg: rgba(190, 18, 60, 0.18);
+  --ok: #A78BFA;
+
+  /* --- Type --- */
+  --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --fs-display: clamp(2.25rem, 1.4rem + 3.4vw, 4.25rem);
+  --fs-h1: clamp(1.875rem, 1.4rem + 1.8vw, 3rem);
+  --fs-h2: clamp(1.5rem, 1.25rem + 1vw, 2.15rem);
+  --fs-h3: 1.25rem;
+  --fs-lead: 1.1875rem;
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-caption: 0.8125rem;
+  --fs-overline: 0.75rem;
+  --fs-button: 1rem;
+  --lh-tight: 1.08;
+  --lh-body: 1.6;
+  --tracking-display: -0.03em;
+  --tracking-overline: 0.14em;
+
+  /* --- Space --- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* --- Shape --- */
+  --radius-chip: 8px;
+  --radius-control: 12px;
+  --radius-card: 18px;
+  --radius-pill: 999px;
+
+  /* --- Depth --- */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.25);
+  --shadow-card-hover: 0 18px 44px rgba(109, 40, 217, 0.35);
+
+  /* --- Motion --- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur: 220ms;
+  --dur-slow: 600ms;
+  --dur-bg: 28s;
+
+  /* --- Layout --- */
+  --container: 1120px;
+  --measure: 64ch;
+  --header-h: 72px;
+  --tap: 44px;
+}

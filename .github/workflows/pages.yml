@@ -1,5 +1,4 @@
 # Deploys the static site to GitHub Pages on every push to main.
-# No build step: the repository root is the site.
 name: Deploy to GitHub Pages
 on:
   push:
@@ -21,10 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Build the site
+        run: python3 tools/build.py
       - name: Stage public site files only
         run: |
           mkdir _public
-          cp -r index.html checklist assets robots.txt sitemap.xml CNAME .nojekyll _public/
+          cp -r index.html checklist assets robots.txt sitemap.xml llms.txt 404.html CNAME .nojekyll _public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _public

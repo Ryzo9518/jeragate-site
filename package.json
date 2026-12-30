@@ -1,0 +1,14 @@
+{
+  "name": "jeragate-site",
+  "private": true,
+  "description": "JeraGate marketing site checks",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "playwright test",
+    "lhci": "lhci autorun"
+  },
+  "devDependencies": {
+    "@lhci/cli": "0.14.0",
+    "@playwright/test": "1.49.1"
+  }
+}

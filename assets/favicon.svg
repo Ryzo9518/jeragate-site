@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-labelledby="fav-title"><title id="fav-title">Jeragate</title>
-  <rect width="100" height="100" rx="22" fill="#241230"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-labelledby="fav-title">
+  <title id="fav-title">JeraGate</title>
+  <rect width="100" height="100" rx="22" fill="#0B1437"/>
   <g fill="none" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
-    <polyline points="21,25 46,50 21,75" stroke="#ee255e"/>
+    <polyline points="21,25 46,50 21,75" stroke="#A78BFA"/>
     <polyline points="51,25 76,50 51,75" stroke="#ffffff"/>
   </g>
 </svg>
