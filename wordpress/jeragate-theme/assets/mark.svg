@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-labelledby="mark-title"><title id="mark-title">Jeragate</title>
+  <rect width="100" height="100" rx="22" fill="#241230"/>
+  <g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="24,28 46,50 24,72" stroke="#ee255e"/>
+    <polyline points="49.5,28 71.5,50 49.5,72" stroke="#ffffff"/>
+  </g>
+</svg>
